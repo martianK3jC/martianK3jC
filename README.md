@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="	https://media1.tenor.com/m/D6abWmPnNHsAAAAC/my-true-love-christmas.gif" />
+  <img src="https://media1.tenor.com/m/D6abWmPnNHsAAAAC/my-true-love-christmas.gif" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
