@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/ik14DQLvLtsAAAAC/24-days-left-24-days-until-christmas.gif" />
+  <img src="https://tenor.com/view/cunning-smile-gif-15781412969529552994.gif" />
 </p>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
