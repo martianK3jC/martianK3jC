@@ -373,7 +373,7 @@ how much I don't know"
 </p>
 
 <p align="center">
-  <img src="./orbital-ascii-dark-blue.svg" width="600" alt="Animated ASCII Art"/>
+  <img src="./orbital-ascii-dark-blue.svg" width="100%" alt="Animated ASCII Art"/>
 </p>
 
 <p align="center">
