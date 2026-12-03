@@ -373,6 +373,10 @@ how much I don't know"
 </p>
 
 <p align="center">
+  <img src="./orbital-ascii-dark-blue.svg" width="600" alt="Animated ASCII Art"/>
+</p>
+
+<p align="center">
   <sub>Still learning. Still figuring things out. Probably clicking buttons.</sub>
 </p>
 
