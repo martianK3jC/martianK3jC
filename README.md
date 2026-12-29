@@ -10,15 +10,15 @@
   />
 </p>
 
-<h3 align="center">
-  3rd Year Computer Science Student
-</h3>
-
 <p align="center">
-  <i>I like the idea of building things that are useful, fun, and make life a little easier.</i>
+  <img
+    src="./assets/decorations/hero-subtitle.svg"
+    width="100%"
+    alt="- A Computer Science student who loves to build, create, and make things come to life."
+  />
 </p>
 
----
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                       ABOUT ME                                 -->
@@ -26,7 +26,7 @@
 
 <p align="center">
   <img
-    src="./assets/about/about-me.svg?v=2"
+    src="./assets/about/about-me.svg?v=3"
     width="100%"
     alt="About Me — Kesha Jane L. Ceniza, BS Computer Science student at CIT-University from Lapu-Lapu City, Cebu, Philippines"
   />
@@ -166,8 +166,14 @@
 <br>
 
 <p align="center">
-  <sub>Current side quest difficulty: questionable.</sub>
+  <img
+    src="./assets/decorations/side-quest-difficulty.svg"
+    height="44"
+    alt="Current side quest difficulty: questionable."
+  />
 </p>
+
+<br>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--                         CONTACT                                -->
@@ -197,8 +203,8 @@
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=chakadesu&label=PROFILE+VISITORS&color=F65936&style=for-the-badge"
-    alt="Profile Views"
+    src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3Dchakadesu&query=%2F%2F*%5Blocal-name()%3D%27text%27%5D%5Blast()%5D&label=PROFILE%20VISITORS&labelColor=0B273D&color=F65936&style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRkRCMTM3IiBzdHJva2Utd2lkdGg9IjIuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMiAxMnMzLjUtNyAxMC03IDEwIDcgMTAgNy0zLjUgNy0xMCA3LTEwLTctMTAtN1oiLz48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzIiBmaWxsPSIjRkRCMTM3Ii8%2BPC9zdmc%2B"
+    alt="Profile Visitors"
   />
 </p>
 
@@ -215,10 +221,6 @@
     width="100%"
     alt="Night mountain overlook with softly glimmering city lights"
   />
-</p>
-
-<p align="center">
-  <sub>Still learning. Still figuring things out. Probably clicking buttons.</sub>
 </p>
 
 
