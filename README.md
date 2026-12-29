@@ -145,7 +145,11 @@
 </p>
 
 <p align="center">
-  <i>Because apparently programming wasn't enough.</i>
+  <img
+    src="./assets/decorations/side-quests-subtitle.svg"
+    height="34"
+    alt="Because apparently programming wasn't enough."
+  />
 </p>
 
 <p align="center">
