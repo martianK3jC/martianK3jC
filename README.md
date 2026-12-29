@@ -66,27 +66,28 @@ status: "still learning, still figuring things out"
 
 ## `tech_stack.exe`
 
-### Currently Using / Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,javascript,html,css,mysql" />
+<p align="center">
+  <img src="./assets/icons/languages/c.svg" width="84" alt="C" title="C" />&nbsp;&nbsp;
+  <img src="./assets/icons/languages/cpp.svg" width="84" alt="C++" title="C++" />&nbsp;&nbsp;
+  <img src="./assets/icons/languages/csharp.svg" width="84" alt="C#" title="C#" />&nbsp;&nbsp;
+  <img src="./assets/icons/languages/java.svg" width="84" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="./assets/icons/languages/python.svg" width="84" alt="Python" title="Python" />
 </p>
 
-### Have Worked With
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,django,kotlin" />
+<p align="center">
+  <img src="./assets/icons/languages/javascript.svg" width="84" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/frontend/html.svg" width="84" alt="HTML" title="HTML" />&nbsp;&nbsp;
+  <img src="./assets/icons/frontend/css.svg" width="84" alt="CSS" title="CSS" />&nbsp;&nbsp;
+  <img src="./assets/icons/backend/django.svg" width="84" alt="Django" title="Django" />&nbsp;&nbsp;
+  <img src="./assets/icons/databases/mysql.svg" width="84" alt="MySQL" title="MySQL" />
 </p>
 
-### Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,linux,figma,vscode" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Fedora-112B3C?style=for-the-badge&logo=fedora&logoColor=F66B0E" />
-  <img src="https://img.shields.io/badge/JetBrains_Rider-112B3C?style=for-the-badge&logo=rider&logoColor=F66B0E" />
+<p align="center">
+  <img src="./assets/icons/tools/git.svg" width="84" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="./assets/icons/infrastructure/ubuntu.svg" width="84" alt="Ubuntu" title="Ubuntu" />&nbsp;&nbsp;
+  <img src="./assets/icons/tools/github.svg" width="84" alt="GitHub" title="GitHub" />&nbsp;&nbsp;
+  <img src="./assets/icons/tools/vscode.svg" width="84" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
+  <img src="./assets/icons/tools/figma.svg" width="84" alt="Figma" title="Figma" />
 </p>
 
 ```text
