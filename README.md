@@ -194,8 +194,8 @@
   <a href="https://www.linkedin.com/in/kesha-jane-ceniza/">
     <img src="./assets/socials/linkedin.svg" width="48.5%" alt="LinkedIn: Kesha Jane Ceniza" />
   </a>&nbsp;
-  <a href="https://github.com/martianK3jC">
-    <img src="./assets/socials/github.svg" width="48.5%" alt="GitHub: martianK3jC" />
+  <a href="https://docs.google.com/document/d/13-HO3YzQ1gXPr_zRg1WwlqBg-e7oJ07D/edit?usp=sharing&ouid=102251986217456377037&rtpof=true&sd=true">
+    <img src="./assets/socials/resume.svg" width="48.5%" alt="Resume: View my Resume" />
   </a>
 </p>
 
