@@ -38,7 +38,9 @@
 <!--                       TECH STACK                               -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `tech_stack.exe`
+<p>
+  <img src="./assets/headers/tech-stack.svg" height="30" alt="TECH STACK" />
+</p>
 
 <p align="center">
   <img src="./assets/icons/languages/c.svg" width="84" alt="C" title="C" />&nbsp;&nbsp;
@@ -87,26 +89,8 @@ Sleep         ██░░░░░░░░  could use improvement
   <a href="https://github.com/martianK3jC/Pig-game">
     <img src="./assets/projects/pig-game.svg" width="48.5%" alt="Pig Game — Interactive browser-based dice game" />
   </a>&nbsp;
-  <a href="https://github.com/martianK3jC/ImageProcessingActivity">
-    <img src="./assets/projects/image-processing-app.svg" width="48.5%" alt="Image Processing App — Real-time C# desktop image filter studio" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/martianK3jC/Backpropagation_Neural_Network">
-    <img src="./assets/projects/backprop-neural-network.svg" width="48.5%" alt="Backprop Neural Net — Neural network training implementation" />
-  </a>&nbsp;
-  <a href="https://github.com/martianK3jC/CalcApp">
-    <img src="./assets/projects/calc-app.svg" width="48.5%" alt="CalcApp — Multi-theme desktop calculator" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/martianK3jC/ChowNow">
-    <img src="./assets/projects/chow-now.svg" width="48.5%" alt="ChowNow — Food ordering web application" />
-  </a>&nbsp;
-  <a href="https://github.com/martianK3jC/PicMosaic">
-    <img src="./assets/projects/pic-mosaic.svg" width="48.5%" alt="PicMosaic — Android photo mosaic creator" />
+  <a href="https://github.com/martianK3jC/BitSprint">
+    <img src="./assets/projects/bitsprint.svg" width="48.5%" alt="BitSprint — Productivity and project management web app" />
   </a>
 </p>
 
@@ -139,12 +123,12 @@ Sleep         ██░░░░░░░░  could use improvement
 <br>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-
 <!--                         STATS                                  -->
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `git status`
+<p>
+  <img src="./assets/headers/git-status.svg" height="30" alt="GIT STATUS" />
+</p>
 
 <p align="center">
   <img
@@ -165,7 +149,9 @@ Sleep         ██░░░░░░░░  could use improvement
 <!--                    SIDE QUESTS                                 -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `side_quests`
+<p>
+  <img src="./assets/headers/side-quests.svg" height="30" alt="SIDE QUESTS" />
+</p>
 
 <p align="center">
   <i>Because apparently programming wasn't enough.</i>
@@ -231,7 +217,9 @@ The bookshelf remembers me.
 <!--                         CONTACT                                -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `./contact`
+<p>
+  <img src="./assets/headers/contact.svg" height="30" alt="CONTACT" />
+</p>
 
 <table>
 <tr>
