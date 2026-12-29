@@ -21,42 +21,16 @@
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-
 <!--                       ABOUT ME                                 -->
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `whoami`
-
-```yaml
-name: Kesha
-location: Cebu, Philippines
-education: 3rd Year BS Computer Science
-university: Cebu Institute of Technology - University
-
-currently:
-  learning:
-    - C#
-    - .NET
-    - Blazor
-    - Application Development
-    - Better software design and development practices
-
-  building:
-    - "[SOMETHING]"
-
-interests:
-  - Building useful software
-  - Designing fun features
-  - Making repetitive tasks less repetitive
-  - Learning how software systems fit together
-  - Upskilling, one rabbit hole at a time
-
-experience: "enough to know how much I don't know"
-status: "still learning, still figuring things out"
-```
-
-> **Current objective:** get better at turning ideas into things that actually work.
+<p align="center">
+  <img
+    src="./assets/about/about-me.svg"
+    width="100%"
+    alt="About Me — Kesha Jane L. Ceniza, BS Computer Science student at CIT-University from Lapu-Lapu City, Cebu, Philippines"
+  />
+</p>
 
 <br>
 
