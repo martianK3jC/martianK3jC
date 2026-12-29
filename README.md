@@ -158,45 +158,10 @@
 
 <br>
 
-<div align="center">
-
-<table width="85%">
-<tr>
-
-<td width="50%" valign="top" align="left">
-
-### Currently Attempting
-
-**Brilliant & Matiks**  
-Making screen time slightly more defensible.
-
-**Doomscrolling**  
-Trying to uninstall this one.
-
-**Free Time**  
-Still trying to locate it.
-
-</td>
-
-<td width="50%" valign="top" align="left">
-
-### I'll Be Back... Eventually
-
-**Genshin Impact**  
-Teyvat can wait. I have deadlines.
-
-**Clash of Clans**  
-My village has probably been raided.
-
-**Reading**  
-The bookshelf remembers me.
-
-</td>
-
-</tr>
-</table>
-
-</div>
+<p align="center">
+  <img src="./assets/decorations/side-quests-attempting.svg" width="48.5%" alt="Currently Attempting — Brilliant & Matiks, Doomscrolling, Free Time" />&nbsp;
+  <img src="./assets/decorations/side-quests-backlog.svg" width="48.5%" alt="I'll Be Back... Eventually — Genshin Impact, Clash of Clans, Reading" />
+</p>
 
 <br>
 
@@ -209,47 +174,30 @@ The bookshelf remembers me.
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p>
-  <img src="./assets/headers/contact.svg" height="30" alt="CONTACT" />
+  <img src="./assets/socials/let-us-connect.svg" width="100%" alt="LET US CONNECT — Got a project in mind, an opportunity to share, or just want to say hi? My inbox is always open." />
 </p>
 
-<table>
-<tr>
-<td width="58%" valign="middle">
+<p align="center">
+  <img src="./assets/socials/location.svg" width="48.5%" alt="Location: Lapu-Lapu City, Cebu, Philippines" />&nbsp;
+  <a href="mailto:keshajane24@gmail.com">
+    <img src="./assets/socials/email.svg" width="48.5%" alt="Email: keshajane24@gmail.com" />
+  </a>
+</p>
 
-### Let's connect.
-
-I'm still figuring out exactly where I want to end up in tech.
-
-For now, I'm learning, experimenting, designing, and getting better at turning ideas into things that work.
-<br>
-
-<a href="mailto:keshajane.ceniza@cit.edu">
-  <img src="https://img.shields.io/badge/Email_Me-F66B0E?style=for-the-badge&logo=gmail&logoColor=EFEFEF" />
-</a>
-
-<a href="https://www.linkedin.com/in/kesha-jane-ceniza/">
-  <img src="https://img.shields.io/badge/LinkedIn-205375?style=for-the-badge&logo=linkedin&logoColor=EFEFEF" />
-</a>
-
-</td>
-
-<td width="42%" align="center" valign="middle">
-
-<pre>
-experience:
-"enough to know
-how much I don't know"
-</pre>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kesha-jane-ceniza/">
+    <img src="./assets/socials/linkedin.svg" width="48.5%" alt="LinkedIn: Kesha Jane Ceniza" />
+  </a>&nbsp;
+  <a href="https://github.com/martianK3jC">
+    <img src="./assets/socials/github.svg" width="48.5%" alt="GitHub: martianK3jC" />
+  </a>
+</p>
 
 <br>
 
 <p align="center">
   <img
-    src="https://komarev.com/ghpvc/?username=chakadesu&label=PROFILE+VISITORS&color=F66B0E&style=for-the-badge"
+    src="https://komarev.com/ghpvc/?username=chakadesu&label=PROFILE+VISITORS&color=F65936&style=for-the-badge"
     alt="Profile Views"
   />
 </p>
