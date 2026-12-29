@@ -3,32 +3,16 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="https://tenor.com/view/cunning-smile-gif-15781412969529552994.gif" />
-</p>
-
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<!--                  CHRISTMAS COUNTDOWN                           -->
-<!-- ═══════════════════════════════════════════════════════════════ -->
-<p align="center">
   <img
-    src="https://awesometime.vercel.app/api?type=countdown&date=2026-12-25T00:00:00&tz=Asia/Manila&label=Christmas&theme=dark&color=F66B0E&accent2=205375&bg=112B3C&font=jetbrains"
-    alt="Countdown to Christmas"
-    width="600"
+    src="./assets/banner/github-readme-banner.svg"
+    width="100%"
+    alt="Hi! I'm Kesha — animated night overlook banner"
   />
 </p>
-
-<h1 align="center">
-  Hi, I'm Kesha!
-  <img
-    src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif"
-    width="35"
-  />
-</h1>
 
 <h3 align="center">
   3rd Year Computer Science Student
 </h3>
-
 
 <p align="center">
   <i>I like the idea of building things that are useful, fun, and make life a little easier.</i>
@@ -359,21 +343,15 @@ how much I don't know"
   <sub>Thanks for wandering this far down my README.</sub>
 </p>
 <!-- ═══════════════════════════════════════════════════════════════ -->
-
 <!--                         FOOTER                                 -->
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
   <img
-    src="https://github.com/martianK3jC/martianK3jC/assets/150229810/ca343634-4abd-46a1-af00-eaf05da28e34"
-    alt="Footer"
-    width="67%"
+    src="./assets/banner/github-readme-footer.svg"
+    width="100%"
+    alt="Night mountain overlook with softly glimmering city lights"
   />
-</p>
-
-<p align="center">
-  <img src="./orbital-ascii-dark-blue.svg" width="100%" alt="Animated ASCII Art"/>
 </p>
 
 <p align="center">
