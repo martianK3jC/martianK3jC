@@ -102,104 +102,65 @@ Sleep         ██░░░░░░░░  could use improvement
 <br>
 
 <!-- ═══════════════════════════════════════════════════════════════ -->
-
 <!--                       PROJECTS                                 -->
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
-## `./projects`
+<p>
+  <img src="./assets/headers/projects.svg" height="30" alt="PROJECTS" />
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/martianK3jC/Pig-game">
+    <img src="./assets/projects/pig-game.svg" width="48.5%" alt="Pig Game — Interactive browser-based dice game" />
+  </a>&nbsp;
+  <a href="https://github.com/martianK3jC/ImageProcessingActivity">
+    <img src="./assets/projects/image-processing-app.svg" width="48.5%" alt="Image Processing App — Real-time C# desktop image filter studio" />
+  </a>
+</p>
 
-### Backpropagation Neural Network
+<p align="center">
+  <a href="https://github.com/martianK3jC/Backpropagation_Neural_Network">
+    <img src="./assets/projects/backprop-neural-network.svg" width="48.5%" alt="Backprop Neural Net — Neural network training implementation" />
+  </a>&nbsp;
+  <a href="https://github.com/martianK3jC/CalcApp">
+    <img src="./assets/projects/calc-app.svg" width="48.5%" alt="CalcApp — Multi-theme desktop calculator" />
+  </a>
+</p>
 
-Implementation of a backpropagation algorithm for neural network training.
+<p align="center">
+  <a href="https://github.com/martianK3jC/ChowNow">
+    <img src="./assets/projects/chow-now.svg" width="48.5%" alt="ChowNow — Food ordering web application" />
+  </a>&nbsp;
+  <a href="https://github.com/martianK3jC/PicMosaic">
+    <img src="./assets/projects/pic-mosaic.svg" width="48.5%" alt="PicMosaic — Android photo mosaic creator" />
+  </a>
+</p>
 
-**Built with:** `C#`
+<br>
 
-<a href="https://github.com/martianK3jC/Backpropagation_Neural_Network">
-  <img src="https://img.shields.io/badge/View_Project-112B3C?style=for-the-badge&logo=github&logoColor=EFEFEF" />
-</a>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                    GROUP PROJECTS                              -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-</td>
+<p>
+  <img src="./assets/headers/group-projects.svg" height="30" alt="GROUP PROJECTS" />
+</p>
 
-<td width="50%" valign="top">
+<p align="center">
+  <img src="./assets/projects/certichain.svg" width="48.5%" alt="CertiChain — Blockchain-based certificate verification (Private group project)" />&nbsp;
+  <a href="https://github.com/dogsideye/TheOnlyException">
+    <img src="./assets/projects/system-crash.svg" width="48.5%" alt="System Crash — Roguelike survival game" />
+  </a>
+</p>
 
-### Pig Game
-
-Interactive browser-based dice game built with vanilla JavaScript.
-
-**Built with:** `HTML` `CSS` `JavaScript`
-
-<a href="https://github.com/martianK3jC/Pig-game">
-  <img src="https://img.shields.io/badge/View_Project-112B3C?style=for-the-badge&logo=github&logoColor=EFEFEF" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### CalcApp
-
-Calculator application featuring multiple visual themes and light/dark modes.
-
-**Built with:** `C#`
-
-<a href="https://github.com/martianK3jC/CalcApp">
- <img src="https://img.shields.io/badge/View_Project-F66B0E?style=for-the-badge&logo=github&logoColor=EFEFEF" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### ChowNow
-
-Food ordering web application built as a group project.
-
-**Built with:** `PHP` `MySQL`
-
-<a href="https://github.com/martianK3jC/ChowNow">
-  <img src="https://img.shields.io/badge/View_Project-F66B0E?style=for-the-badge&logo=github&logoColor=EFEFEF" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### PicMosaic
-
-Mobile application for creating photo mosaics.
-
-**Built with:** `Kotlin`
-
-<a href="https://github.com/martianK3jC/PicMosaic">
-  <img src="https://img.shields.io/badge/View_Project-112B3C?style=for-the-badge&logo=github&logoColor=EFEFEF" />
-</a>
-
-</td>
-
-<td width="50%" valign="top">
-
-### What's Next?
-
-There are things happening.
-
-Probably.
-<pre><code>public void Future()
-{
-    KeepLearning();
-    KeepBuilding();
-}</code></pre>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://github.com/GReturn/AlphaQt-World-Happiness-Index-Data-Analysis-and-Visualization">
+    <img src="./assets/projects/alphaqt.svg" width="48.5%" alt="AlphaQt — World Happiness Index analysis" />
+  </a>&nbsp;
+  <a href="https://github.com/GReturn/Takapi">
+    <img src="./assets/projects/takapi.svg" width="48.5%" alt="Takapi — Digital savings app" />
+  </a>
+</p>
 
 <br>
 
