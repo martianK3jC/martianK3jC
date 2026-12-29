@@ -26,7 +26,7 @@
 
 <p align="center">
   <img
-    src="./assets/about/about-me.svg"
+    src="./assets/about/about-me.svg?v=2"
     width="100%"
     alt="About Me — Kesha Jane L. Ceniza, BS Computer Science student at CIT-University from Lapu-Lapu City, Cebu, Philippines"
   />
@@ -65,15 +65,6 @@
   <img src="./assets/icons/tools/vscode.svg" width="84" alt="VS Code" title="VS Code" />&nbsp;&nbsp;
   <img src="./assets/icons/tools/figma.svg" width="84" alt="Figma" title="Figma" />
 </p>
-
-```text
-C#            ███████░░░  learning and using
-JavaScript    ███████░░░  familiar territory
-HTML / CSS    ████████░░  making things look less tragic
-Git           ███████░░░  mostly behaving
-Figma         ████████░░  design mode activated
-Sleep         ██░░░░░░░░  could use improvement
-```
 
 <br>
 
