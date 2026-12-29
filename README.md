@@ -123,13 +123,13 @@
 
 <p align="center">
   <img
-  src="https://github-readme-streak-stats-two-sand.vercel.app?user=martianK3jC&background=112B3C&border=205375&stroke=205375&ring=F66B0E&fire=F66B0E&currStreakNum=EFEFEF&sideNums=EFEFEF&currStreakLabel=F66B0E&sideLabels=EFEFEF&dates=EFEFEF&border_radius=10"
-  height="180"
-  alt="GitHub Streak"
-/>
+    src="https://github-readme-streak-stats-two-sand.vercel.app?user=martianK3jC&background=00000000&border=30363D&stroke=F65936&ring=F65936&fire=FDB137&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FDB137&sideLabels=FDB137&dates=D8D5D0&border_radius=7"
+    height="168"
+    alt="GitHub Streak"
+  />&nbsp;
   <img
-    src="https://lanyard.cnrad.dev/api/846335834301923409?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=20px&v=2"
-    height="180"
+    src="https://lanyard.cnrad.dev/api/846335834301923409?theme=dark&bg=0d1117&animated=true&hideDiscrim=true&borderRadius=7px&v=2"
+    height="168"
     alt="Discord Presence"
   />
 </p>
